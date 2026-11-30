@@ -12,4 +12,6 @@ Date            Topic
 27/11/26    Revised Climbing Stairs.    
 27/11/26    Revised Climbing Stairs.    
 28/11/26    Revised Reverse Integer.    
+29/11/26    Sunday Is Funday.
+30/11/26    Revised Palindrome Number.    
 
