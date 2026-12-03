@@ -1,5 +1,3 @@
-import javax.swing.tree.TreeNode;
-
 public class lc572_SubtreeofAnotherTree {
     static class TreeNode {
         int val;

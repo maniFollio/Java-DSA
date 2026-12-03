@@ -15,5 +15,6 @@ Date            Topic
 29/11/26    Sunday Is Funday.
 30/11/26    Revised Palindrome Number.    
         New Month
-01/12/26    Revised Valid Parentheses.    
-
+01/12/26    Revised Valid Parentheses.
+02/12/26    Solved Subtree of Another Tree.
+03/12/26    Revised Subtree of Another Tree.
