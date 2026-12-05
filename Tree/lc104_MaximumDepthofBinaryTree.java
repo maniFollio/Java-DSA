@@ -15,6 +15,8 @@ public class lc104_MaximumDepthofBinaryTree {
         if (root == null) {
             return 0;
         }
-        return Math.max(maxDepth(root.left), maxDepth(root.right)) + 1;
+        int leftHeight = maxDepth(root.left);
+        int rightHeigth = maxDepth(root.right);
+        return Math.max(leftHeight, rightHeigth) + 1;
     }
 }
