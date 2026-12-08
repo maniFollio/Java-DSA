@@ -18,3 +18,4 @@ Date            Topic
 01/12/26    Revised Valid Parentheses.
 02/12/26    Solved Subtree of Another Tree.
 03/12/26    Revised Subtree of Another Tree.
+08/12/26    Revised Number Of Good Nodes.
