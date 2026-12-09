@@ -16,37 +16,22 @@ public class lc113_pathSumII {
 
     public List<List<Integer>> pathSum(TreeNode root, int targetSum) {
         List<List<Integer>> result = new ArrayList<>();
-        List<Integer> currentPath = new ArrayList<>();
-
-        // Start DFS from the root
-        findPaths(root, targetSum, currentPath, result);
-
+        List<Integer> currList = new ArrayList<>();
+        helperFunction(root, targetSum, currList, result);
         return result;
     }
 
-    private void findPaths(TreeNode node, int remainingSum, List<Integer> currentPath, List<List<Integer>> result) {
-        // Base case: if node is null, return immediately
-        if (node == null) {
+    private void helperFunction(TreeNode root, int targetSum, List<Integer> currList, List<List<Integer>> result) {
+        if (root == null) {
             return;
         }
-
-        // Add current node's value to the path tracking list
-        currentPath.add(node.val);
-
-        // Check if the current node is a leaf and matches the remaining sum requirement
-        if (node.left == null && node.right == null && node.val == remainingSum) {
-            // We must create a new ArrayList instance because currentPath is mutated during
-            // backtracking
-            result.add(new ArrayList<>(currentPath));
+        currList.add(root.val);
+        if (root.left == null && root.right == null && targetSum == root.val) {
+            result.add(new ArrayList<>(currList));
         } else {
-            // Otherwise, recursively explore left and right subtrees
-            findPaths(node.left, remainingSum - node.val, currentPath, result);
-            findPaths(node.right, remainingSum - node.val, currentPath, result);
+            helperFunction(root.left, targetSum - root.val, currList, result);
+            helperFunction(root.right, targetSum - root.val, currList, result);
         }
-
-        // Backtrack: Remove the current node from the path before returning to the
-        // parent node
-        currentPath.remove(currentPath.size() - 1);
+        currList.remove(currList.size() - 1);
     }
-
 }
