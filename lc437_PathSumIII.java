@@ -12,7 +12,7 @@ public class lc437_PathSumIII {
     }
 
     public int pathSum(TreeNode root, int targetSum) {
-        if(root == null){
+        if (root == null) {
             return 0;
         }
         int count = countSum(root, targetSum);
@@ -20,11 +20,14 @@ public class lc437_PathSumIII {
         int right = pathSum(root.right, targetSum);
         return count + left + right;
     }
-    private int countSum(TreeNode root, targetSum){
-        if(root == null){
+
+    private int countSum(TreeNode root, int targetSum) {
+        if (root == null) {
             return 0;
         }
-        int leftPath = countSum(root.left, targetSum);
-        return leftPath + rightPath + crrCount;
+        int crrCount = (root.val == targetSum) ? 1 : 0;
+        int leftPath = countSum(root.left, targetSum - root.val);
+        int rightPath = countSum(root.left, targetSum - root.val);
+        return crrCount + leftPath + rightPath;
     }
 }
