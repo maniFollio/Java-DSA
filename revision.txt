@@ -21,3 +21,4 @@ Date            Topic
 08/12/26    Revised Number Of Good Nodes.
 09/12/26    Revised Path sum I and Path Sum II.
 11/12/26    Revised Balanced Binary Tree.
+12/12/26    Revised Count Good Nodes in a Binary Tree.
