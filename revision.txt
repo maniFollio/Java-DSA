@@ -22,3 +22,4 @@ Date            Topic
 09/12/26    Revised Path sum I and Path Sum II.
 11/12/26    Revised Balanced Binary Tree.
 12/12/26    Revised Count Good Nodes in a Binary Tree.
+15/12/26    Revised Right Side view and Maximum Path Sum.
