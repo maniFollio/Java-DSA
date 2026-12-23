@@ -9,6 +9,7 @@ public class lc235_lowestCommonAncestor {
             left = null;
             right = null;
         }
+    }
 
         public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
             if (root == null) {
@@ -22,5 +23,4 @@ public class lc235_lowestCommonAncestor {
             }
             return root;
         }
-    }
 }
