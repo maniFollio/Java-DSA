@@ -14,29 +14,30 @@ public class lc1382_BalanceaBinarySearchTree {
         }
     }
 
+    List<Integer> list = new ArrayList<>();
+
     public TreeNode balanceBST(TreeNode root) {
-        List<Integer> list = new ArrayList<>();
-        inOrder(root, list);
-        return helperFun(list, 0, list.size() - 1);
+        inOrder(root);
+        return helperFun(0, list.size() - 1);
     }
 
-    TreeNode helperFun(List<Integer> list, int start, int end) {
+    TreeNode helperFun(int start, int end) {
         if (start > end) {
             return null;
         }
         int mid = (start + end) / 2;
         TreeNode root = new TreeNode(list.get(mid));
-        root.left = helperFun(list, start, mid - 1);
-        root.right = helperFun(list, mid + 1, end);
+        root.left = helperFun(start, mid - 1);
+        root.right = helperFun(mid + 1, end);
         return root;
     }
 
-    void inOrder(TreeNode root, List<Integer> res) {
+    void inOrder(TreeNode root) {
         if (root == null) {
             return;
         }
-        inOrder(root.left, res);
-        res.add(root.val);
-        inOrder(root.right, res);
+        inOrder(root.left);
+        list.add(root.val);
+        inOrder(root.right);
     }
 }
